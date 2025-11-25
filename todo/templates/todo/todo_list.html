@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>To-Do List</title>
+</head>
+<body>
+    <h1>To-Do List</h1>
+    <a href="{% url 'add_todo' %}">Add New To-Do</a>
+    <ul>
+        {% for todo in todos %}
+            <li>{{ todo.task }} - {% if todo.completed %}Done{% else %}Not Done{% endif %}</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
